@@ -1,0 +1,18 @@
+filters:
+  and:
+    - file.inFolder("papers")
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - primary_author
+      - publish_date
+    sort:
+      - property: authors
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 393
+      note.primary_author: 171
