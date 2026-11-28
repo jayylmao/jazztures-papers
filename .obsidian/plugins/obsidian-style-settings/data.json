@@ -21,7 +21,18 @@
   "baseline-style@@tab-divider": false,
   "baseline-style@@tab-full-width": false,
   "baseline-style@@metadata-heading-off": true,
-  "baseline-style@@metadata-add-property-off": false,
   "baseline-style@@header-height": "54px",
-  "baseline-style@@reduce-motion": true
+  "baseline-style@@reduce-motion": false,
+  "baseline-style@@background-contrast-dark": "contrast-dark",
+  "baseline-style@@status-bar-style": "status-bar-baseline",
+  "baseline-style@@hover-sidedock": true,
+  "baseline-style@@hover-sidedock-trigger-area": "16px",
+  "baseline-style@@hover-sidedock-style": "hover-sidedock-solid",
+  "baseline-style@@inline-title-font": "Instrument Serif",
+  "baseline-style@@h1-font": "Instrument Serif",
+  "baseline-style@@h2-font": "Instrument Serif",
+  "baseline-style@@h3-font": "Instrument Serif",
+  "baseline-style@@h4-font": "Instrument Serif",
+  "baseline-style@@h5-font": "Instrument Serif",
+  "baseline-style@@h6-font": "Instrument Serif"
 }

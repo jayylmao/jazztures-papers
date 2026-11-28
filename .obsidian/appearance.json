@@ -2,5 +2,7 @@
   "accentColor": "#a4bca5",
   "monospaceFontFamily": "Cartograph CF",
   "cssTheme": "Baseline",
-  "showRibbon": false
+  "showRibbon": false,
+  "baseFontSizeAction": false,
+  "translucency": false
 }
